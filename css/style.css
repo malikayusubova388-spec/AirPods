@@ -120,6 +120,7 @@ body {
 }
 
 .model-3__text {
+    position: relative;
     font-size: 18px;
     font-weight: 700;
 }
